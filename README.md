@@ -85,7 +85,7 @@ Then long-press your current watch face, swipe to the end, tap **Add watch face*
 **Encore**.
 
 For the song line, also install **[Now Playing](https://github.com/desolationno1/Now-Playing)**
-(version 1.1 or newer) on your phone and watch.
+(version 1.2 or newer) on your phone and watch.
 
 Only download Encore from this page. Copies from anywhere else may have been tampered with.
 
