@@ -62,8 +62,9 @@ clouds drift, rain and snow fall, stars twinkle and lightning flashes.
 ## Features
 
 - Big, easy-to-read clock (12 or 24 hours, following your watch) and the date
-- Animated weather icon and temperature; tap it to open Samsung Weather
-- Today's forecast: high, low and chance of rain
+- Animated weather icon and temperature, and today's forecast (high, low and chance of rain);
+  tap either to open your weather app. Galaxy watches use Samsung Weather automatically; on
+  other watches, pick your weather app once in **Customise** under "Weather app"
 - Steps circle with a green ring that fills towards your daily goal; tap it to open Samsung Health
 - Two circles you choose in Customise (heart rate and battery to start with)
 - "Now playing" line with bouncing bars while music plays, from the Now Playing app
@@ -93,8 +94,7 @@ Found a bug or have an idea? Open an [issue](../../issues).
 ## Requirements and known limits
 
 - Needs Wear OS 6 or newer (Watch Face Format 4).
-- Tapping the weather and steps opens Samsung's own apps, so those taps only work on Galaxy
-  watches.
+- Tapping the steps circle opens Samsung Health, so that tap only works on Galaxy watches.
 - Always-on mode hasn't been tested on a real watch yet.
 - Samsung's watches redraw faces at about 20 frames a second, so the seconds dot moves a little
   less smoothly than it would on a phone.
