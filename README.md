@@ -43,6 +43,9 @@ colours mean something.
 
 The others: Ice, Lilac, Tangerine, Ruby, Rose, Orchid, Aqua, Lime, Sand and Silver.
 
+Want the song in a different colour? **Music colour**, also in Customise, gives the song line
+any of the 15 colours on its own. It starts on "Same as colour", which follows the colour above.
+
 ## Animated weather
 
 Every condition the watch reports has its own icon that moves the way the weather does: the
@@ -71,7 +74,7 @@ sunset, clear and partly cloudy skies switch to the moon, with twinkling stars.
 - "Now playing" line with bouncing bars while music plays, from the Now Playing app; it takes
   the place of tomorrow's forecast, so nothing else moves
 - 15 colours: White, Coral, Ice, Mint, Lilac, Gold, Tangerine, Ruby, Rose, Orchid, Cobalt, Aqua,
-  Lime, Sand and Silver
+  Lime, Sand and Silver, plus a separate colour for the song line if you like
 - A seconds dot that sweeps round the edge, with 60 minute marks (every fifth one bigger)
 - Always-on mode kept to a dim clock and date, to save battery
 
