@@ -4,6 +4,8 @@
 
 <h1 align="center">Encore</h1>
 
+<p align="center"><b>Coming soon to Google Play.</b> The store link will be added here.</p>
+
 <p align="center"><b>A simple, black watch face that shows the time, the weather and the song you're playing.</b></p>
 
 Encore is a watch face for Wear OS watches. It was made on a Galaxy Watch7.
@@ -69,8 +71,8 @@ wind. At night, the sun turns into a moon with twinkling stars.
 
 ## Getting Encore
 
-**Coming to Google Play.** There's nothing to download here for now. What changed in each version is on
-the **[Releases](../../releases)** page.
+**Coming soon to Google Play.** The store link will be added here. Until then, there's nothing to
+download. What changed in each version is on the **[Releases](../../releases)** page.
 
 The song line also needs **[Now Playing](https://github.com/desolationno1/Now-Playing)** on your phone
 and watch.
