@@ -67,19 +67,13 @@ wind. At night, the sun turns into a moon with twinkling stars.
 - When your watch dims (with Always On Display turned on), it shows only the time and the date.
 - While the watch charges, the weather moves down a little so it doesn't sit under the charging icon.
 
-## How to install it
+## Getting Encore
 
-1. Download `Encore-vX.apk` from the **[Releases](../../releases/latest)** page.
-2. Put it on your watch. Watches can't install apps from a download by tapping them, so use a phone
-   app that does it for you (for example **Wear Installer** or **Bugjaeger**), or
-   [ADB](https://developer.android.com/tools/adb): `adb install Encore-vX.apk`.
-3. On the watch, press and hold the current watch face, swipe to the end, tap **Add watch face**
-   and choose **Encore**.
+**Coming to Google Play.** There's nothing to download here for now. What changed in each version is on
+the **[Releases](../../releases)** page.
 
-For the song line, also install **[Now Playing](https://github.com/desolationno1/Now-Playing)** on
-your phone and watch.
-
-Only download Encore from this page. Copies from other places could have been changed.
+The song line also needs **[Now Playing](https://github.com/desolationno1/Now-Playing)** on your phone
+and watch.
 
 Found a problem or have an idea? Open an [issue](../../issues).
 
