@@ -65,7 +65,7 @@ wind. At night, the sun turns into a moon with twinkling stars.
 
 - The edge of the face is kept simple, with just two small marks, so the watch has less to draw.
 - When your watch dims (with Always On Display turned on), it shows only the time, the date and a
-  thin ring in your colour.
+  ring in your colour.
 - While the watch charges, the weather moves down a little so it doesn't sit under the charging icon.
 
 ## How to install it
