@@ -14,19 +14,19 @@ At a glance you see:
 
 - **The time**, big and easy to read, and the date
 - **The weather right now**, with a small moving picture (the sun's rays turn, rain falls, and so on)
-- **Tomorrow's weather**, on one line under the date
+- **Tomorrow's weather**, under the time
 - **The song you're playing**, if you also use the free [Now Playing](https://github.com/desolationno1/Now-Playing) app
-- **Your steps, heart rate and battery**, in three circles at the bottom
+- **Your steps and battery**, as two curves up the sides of the screen
+- **The numbers**: steps, heart rate and battery, in a small row at the bottom
 
 <p align="center"><sub>The pictures use made-up numbers, not real ones.</sub></p>
 
-## Music or weather, on the same line
+## Music or weather, in the same place
 
-When nothing is playing, the line under the date shows **tomorrow's weather**. Its colour matches
-the weather: gold for sun, blue for rain, and so on.
+When nothing is playing, you see **tomorrow's weather** under the time: the high, the low and the
+chance of rain. Its colour matches the weather: gold for sun, blue for rain, and so on.
 
-When you play a song, that line changes to **the song's name**, with little bars bouncing next to it.
-When the song stops, tomorrow's weather comes back. Nothing else on the face moves.
+When you play a song, that changes to **the song's name**, with the artist below it. When the song stops, tomorrow's weather comes back. Nothing else on the face moves.
 
 Tap the song to open the music player. Tap the weather to open your weather app.
 
@@ -38,7 +38,7 @@ Tap the song to open the music player. Tap the weather to open your weather app.
 
 ## Pick your colour
 
-Choose one of 15 colours. It changes the date, the song and the small mark at the top of the edge.
+Choose one of 15 colours. It changes the date and the song.
 
 To change it, press and hold the watch face, then tap **Customise**.
 
@@ -65,8 +65,9 @@ wind. At night, the sun turns into a moon with twinkling stars.
 
 ## Easy on your battery
 
-- The edge of the face is kept simple, with just two small marks, so the watch has less to draw.
+- The background is black and the design is simple, so the watch has less to draw.
 - When your watch dims (with Always On Display turned on), it shows only the time and the date.
+  They stay in the same place, so waking the watch looks smooth.
 - While the watch charges, the weather moves down a little so it doesn't sit under the charging icon.
 
 ## Getting Encore
@@ -74,7 +75,7 @@ wind. At night, the sun turns into a moon with twinkling stars.
 **Coming soon to Google Play.** The store link will be added here. Until then, there's nothing to
 download. What changed in each version is on the **[Releases](../../releases)** page.
 
-The song line also needs **[Now Playing](https://github.com/desolationno1/Now-Playing)** on your phone
+The song also needs **[Now Playing](https://github.com/desolationno1/Now-Playing)** on your phone
 and watch.
 
 Found a problem or have an idea? Open an [issue](../../issues).
@@ -82,7 +83,7 @@ Found a problem or have an idea? Open an [issue](../../issues).
 ## Good to know
 
 - Your watch needs Wear OS 6 or newer.
-- Tapping the steps circle opens Samsung Health, so that only works on Galaxy watches.
+- Tapping your steps opens Samsung Health, so that only works on Galaxy watches.
 - On other watches, choose your weather app once under **Customise** → **Weather app**.
 
 ## Made with AI
