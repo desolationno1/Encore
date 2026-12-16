@@ -26,7 +26,9 @@ At a glance you see:
 When nothing is playing, you see **tomorrow's weather** under the time: the high, the low and the
 chance of rain. Its colour matches the weather: gold for sun, blue for rain, and so on.
 
-When you play a song, that changes to **the song's name**, with the artist below it. When the song stops, tomorrow's weather comes back. Nothing else on the face moves.
+When you play a song, that changes to **the song's name**, with the artist below it, and a
+small **equalizer** moves along the bottom edge. The bars are just for looks; they don't follow the real
+beat. When the song stops, tomorrow's weather comes back.
 
 Tap the song to open the music player. Tap the weather to open your weather app.
 
@@ -38,7 +40,7 @@ Tap the song to open the music player. Tap the weather to open your weather app.
 
 ## Pick your colour
 
-Choose one of 15 colours. It changes the date and the song.
+Choose one of 15 colours. It changes the date, the song and the equalizer.
 
 To change it, press and hold the watch face, then tap **Customise**.
 
@@ -50,7 +52,7 @@ To change it, press and hold the watch face, then tap **Customise**.
 <p align="center"><sub>White · Coral · Cobalt</sub></p>
 
 The colours are White, Coral, Ice, Mint, Lilac, Gold, Tangerine, Ruby, Rose, Orchid, Cobalt, Aqua,
-Lime, Sand and Silver. You can also give the song its own colour, under **Music colour**.
+Lime, Sand and Silver. You can also give the song and the equalizer their own colour, under **Music colour**.
 
 ## Weather that moves
 
